@@ -5,7 +5,7 @@ const state = {
   reviews: [],
   selectedReviewCompanyId: "",
 };
-// 
+
 
 const $ = (selector) => document.querySelector(selector);
 
